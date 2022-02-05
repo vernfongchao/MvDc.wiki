@@ -1,4 +1,4 @@
-#Users
+# Users
 ## Signing up
 
 - As a non-user, I should be able to create an account.
