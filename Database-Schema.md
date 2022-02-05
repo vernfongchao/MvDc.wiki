@@ -5,9 +5,9 @@ This page will display all my tables
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | not null, pk |
-| username | string | not null, minLength:3, maxLength:30, indexed, unique |
-| email | string | not null, minLength:3, maxLength:256, indexed, unique |
-| hashedPassword | string | not null, minLength && maxLength:60 |
+| username | string | not null, minLength: 3, maxLength: 30, indexed, unique |
+| email | string | not null, minLength: 3, maxLength: 256, indexed, unique |
+| hashedPassword | string | not null, minLength && maxLength: 60 |
 
 - Index on `email, unique:true`
 - Index on `email, unique:true`
@@ -15,10 +15,9 @@ This page will display all my tables
 ## Questions
 | column name | data type | details |
 | ----------- | ----------- | -----------|
-| id | integer | pk, increment, not null |
-| title | string | not null |
+| id | integer | not null, pk  |
 | content | string | not null |
-| userId | int | ref: > users.id |
+| userId | int | not null, foreign key|
 
 - `userId` references `Users` Table
 
@@ -27,5 +26,8 @@ This page will display all my tables
 | ----------- | ----------- | -----------|
 | id | integer | pk, increment, not null |
 | content | string | not null |
-| userId | int | ref: > cats.id |
-| questionId | int | ref: > questions.id not null |
+| userId | int | not null, foreign key |
+| questionId | int | not null, foreign key |
+
+- `userId` references `Users` Table
+- `questionId` references `Questions` Table
