@@ -5,7 +5,7 @@ MvDc, a [Quora](https://www.quora.com/) clone, is a social media, forum applicat
 
 ## [Feature List](https://github.com/vernfongchao/MvDc/wiki/MVP-Feature-List)
 
-List of features needed for the Minimum Viable Product (MVP)
+List of features needed for the Minimum Viable Product (MVP) and its CRUD features
 
 ## [Database Schema](https://github.com/vernfongchao/MvDc/wiki/Database-Schema)
 
