@@ -37,8 +37,8 @@ This page will display all my tables
 | ----------- | ----------- | -----------|
 | id | integer | not null, pk |
 | content | string | not null |
-| userId | int | not null |
-| answerId | int | not null |
+| userId | int | not null, foreign key  |
+| answerId | int | not null, foreign key  |
 
 - `userId` references `Users` Table
 - `answerId` references `Answers` Table
