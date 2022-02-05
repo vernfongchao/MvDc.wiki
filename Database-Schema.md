@@ -1,6 +1,8 @@
-## Tables
+# Schema
 
 ![](https://user-images.githubusercontent.com/91238232/152630977-513ef9a4-742a-4710-89cf-cf6c72208c10.png)
+
+# Tables
 
 ## Users
 | column name | data type | details |
