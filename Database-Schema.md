@@ -4,13 +4,13 @@ This page will display all my tables
 ## Users
 | column name | data type | details |
 | ----------- | ----------- | -----------|
-| id | integer | pk, increment, not null |
-| username | string | unique, not null, maxLength:20 |
-| email | string | unique, not null |
-| hashedPassword | string | not null |
+| id | integer | not null, pk |
+| username | string | not null, minLength:3, maxLength:30, indexed, unique |
+| email | string | not null, minLength:3, maxLength:256, indexed, unique |
+| hashedPassword | string | not null, minLength && maxLength:60 |
 
 - Index on `email, unique:true`
-- Index on email, unique:true
+- Index on `email, unique:true`
 
 ## Questions
 | column name | data type | details |
@@ -20,4 +20,12 @@ This page will display all my tables
 | content | string | not null |
 | userId | int | ref: > users.id |
 
-- userId references Users Table
+- `userId` references `Users` Table
+
+## Answers
+| column name | data type | details |
+| ----------- | ----------- | -----------|
+| id | integer | pk, increment, not null |
+| content | string | not null |
+| userId | int | ref: > cats.id |
+| questionId | int | ref: > questions.id not null |
