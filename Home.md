@@ -15,6 +15,6 @@ List of user stories for each feature
 
 Schema of how our PostgreSQL database will be set up
 
-## [Routes](https://github.com/vernfongchao/MvDc/wiki/Frontend-Routes)
+## [Frontend Routes](https://github.com/vernfongchao/MvDc/wiki/Frontend-Routes)
 
 Routes that return an HTML page that the user can interact with
