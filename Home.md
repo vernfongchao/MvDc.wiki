@@ -7,14 +7,6 @@ MvDc, a [Quora](https://www.quora.com/)clone, is a social media, forum applicati
 
 List of features needed for the Minimum Viable Product (MVP)
 
-## [User Stories](https://github.com/vernfongchao/MvDc/wiki/User-Stories)
-
-List of user stories for each feature
-
 ## [Database Schema](https://github.com/vernfongchao/MvDc/wiki/Database-Schema)
 
 Schema of how our PostgreSQL database will be set up
-
-## [Frontend Routes](https://github.com/vernfongchao/MvDc/wiki/Frontend-Routes)
-
-Routes that return an HTML page that the user can interact with
