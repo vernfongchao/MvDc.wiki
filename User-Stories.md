@@ -1,47 +1,48 @@
 # Signing up
 
- - As a non-user, I should be able to create an account.
-    - I want to have my own personalized account and question feed as well as being able to post questions/answers/comments/replies
+- As a non-user, I should be able to create an account.
+   - I want to have my own personalized account and question feed as well as being able to post questions/answers/comments/replies
 
- - As a non-user, who doesn't have an account I should be able to sign up
-    - I want to have easy accessibility to sign up
-       - When signing up I should be prompted to enter a username, email address, password, confirm password and a button to submit and redirect to a home page. 
-       - If I unsuccessfully try to sign up, the page should refresh with the info I have already input filled in except if password and confirm password do not match
+- As a non-user, who doesn't have an account I should be able to sign up
+   - I want to have easy accessibility to sign up
+     - When signing up I should be prompted to enter a username, email address, password, confirm password and a button to submit and redirect to a home page. 
+     - If I unsuccessfully try to sign up, the page should refresh with the info I have already input filled in except if password and confirm password do not match
 
-    - My account should not be able to be logged into with false information or my account will be compromised
+- My account should not be able to be logged into with false information or my account will be compromised
 
 # Login
 
- - As an unauthorized user, I want to be able to login to the website.
-    - As a user I want to login so I have my own personalized question feed and be able to ask question, answer questions, or comment on answers.
+- As an unauthorized user, I want to be able to login to the website.
+   - As a user I want to login so I have my own personalized question feed and be able to ask question, answer questions, or comment on answers.
 
- - As a user, I want to be able to update my bio or log in information
-    - Once logged in as an user, I should have a link to be able to update my information. 
+- As a user, I want to be able to update my bio or log in information
+   - Once logged in as an user, I should have a link to be able to update my information. 
 
 # Demo User
 
- - As an non-user, I should have an option to log in as a demo
-    - If I am unsure if I want to be a user of this app I want to see what its capable of before I decide to or not.
+- As a non-user, I should have an option to log in as a demo
+   - If I am unsure if I want to be a user of this app I want to see what its capable of before I decide to or not.
 
 # Questions
 
- - As an user I should be able to post questions.
-	- If I have a question about who the best superhero is and want to see what other people think, I want to be able to ask that question
+- As an user I should be able to post questions.
+   - If I have a question about who the best superhero is and want to see what other people think, I want to be able to ask that question
 
- - As a user or non-user, If there's a question that I need answers to I should be able to see if there's already a question up
-     - Even if I'm not logged in, if I see a question that's already been asked I wouldn't need to go and post the same question. Even if I am not an user, more foot traffic is always better for business even if I am not a user.
+- As an user or non-user, If there's a question that I need answers to I should be able to see if there's already a question up
+   - Even if I'm not logged in, if I see a question that's already been asked I wouldn't need to go and post the same question. Even if I am not an user, more foot traffic is always better for business even if I am not a user.
 
 - As an user I should be able to edit my questions. 
- - If there's a mistake or if there's new information I may have about my question I should be able to change it.
+   - If there's a mistake or if there's new information I may have about my question I should be able to change it.
 
-Delete Questions
-- As an authorized user I should be able to delete my questions. As a user if I no longer need the answer to a question I should be able to delete it.
+- As an user, I should be able to delete my questions. 
+   -If I no longer need the answer to a question or no longer want my question to be seen I should be able to delete it.
 
 
 # Answers
- - Create Answers
-    - As a logged-in user, I want to be able to reply to questions other users have posted, add details to my answer if I also have the same question, or support other answers a question might already have.
- - Read Answers
+
+- As an user, I want to be able to answer questions other users have posted
+   -add details to my answer if I also have the same question, or support other answers a question might already have.
+
     - As a logged-in user, I want to be able to see a list of my answers so I can navigate to questions that I have replied to.
 
  - Update Answers
