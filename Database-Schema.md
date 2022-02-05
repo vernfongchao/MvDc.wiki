@@ -1,5 +1,5 @@
 This page will display all my tables
-![](https://user-images.githubusercontent.com/91238232/152630211-19a7553d-fc47-488c-aaf0-a2cefedfad6f.png)
+![](https://user-images.githubusercontent.com/91238232/152630977-513ef9a4-742a-4710-89cf-cf6c72208c10.png)
 
 ## Users
 | column name | data type | details |
