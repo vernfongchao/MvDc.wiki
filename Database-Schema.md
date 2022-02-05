@@ -9,5 +9,15 @@ This page will display all my tables
 | email | string | unique, not null |
 | hashedPassword | string | not null |
 
-- index on email, unique:true
-- index on email, unique:true
+- Index on `email, unique:true`
+- Index on email, unique:true
+
+## Questions
+| column name | data type | details |
+| ----------- | ----------- | -----------|
+| id | integer | pk, increment, not null |
+| title | string | not null |
+| content | string | not null |
+| userId | int | ref: > users.id |
+
+- userId references Users Table
