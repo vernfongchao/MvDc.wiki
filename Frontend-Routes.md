@@ -1,6 +1,6 @@
 # User-facing routes
 
-##Frontend Routes:
+## Frontend Routes:
 
 ## [/](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes#)
 Landing Page
