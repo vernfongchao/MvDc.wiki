@@ -3,7 +3,7 @@ Landing Page
 This page displays a landing page to sign up or login.
  If a user is logged in it will display the home page if not they will be prompted to login
 
-## [/activities](https://github.com/vernfongchao/MvDc/wiki/Frontend-Routes#questions)
+## [/activities](https://github.com/vernfongchao/MvDc/wiki/Frontend-Routes#activities)
 Question Collection page
 this page displays all the questions a user have made.
 
