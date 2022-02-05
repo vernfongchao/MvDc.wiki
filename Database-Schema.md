@@ -1,2 +1,2 @@
 This page will display all my tables
-https://user-images.githubusercontent.com/91238232/152630136-b8917451-93bb-46f9-bc46-2c767e906aed.png
+![](![image](https://user-images.githubusercontent.com/91238232/152630211-19a7553d-fc47-488c-aaf0-a2cefedfad6f.png))
