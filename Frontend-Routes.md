@@ -1,6 +1,6 @@
 ## [/](https://github.com/vernfongchao/MvDc/wiki/Frontend-Routes#)
 Landing Page
-This page displays a landing page to sign up or login
+This page displays a landing page to sign up or login.
 If a user is logged in it will display the home page if not they will be prompted to login
 
 ## [/activities](https://github.com/vernfongchao/MvDc/wiki/Frontend-Routes#questions)
