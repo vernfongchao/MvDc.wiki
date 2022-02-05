@@ -23,7 +23,7 @@ This is the MVP Feature list for [MvDc](https://mvdc-vc.herokuapp.com/), a socia
 
 ## 3. Answers
 
-Logged in users can perform the following actions
+### Logged in users can perform the following actions
 
  - Users can post answers to any question
  - Users will have an activity page that they can see their recent answers to a question
