@@ -66,21 +66,16 @@
 
 ### Deleting Answers
 
-- As a user, I want to be able to delete any answers that I have posted 
+- As a user, I want to be able to delete any answers that I have posted .
    -I can remove answers to questions that I don't need answered anymore or an answer I did not mean to post.
 
-# Topics
+# Search Bar
 
-### Creating Topics
-    - As a logged in user, I want to be able to view and click on a topic to view questions related to the Topic. 
-    - As a logged in user, I should be able to add my own topic to a question.
+### Creating Searches
+- As am user or non-user I want to be able to search questions.
+   - I want to see if there's any question that already have been ask and see if there are any answers to them
 
- - Read Topic
-    - As a logged in user, I want to be able to view a page that will display a list of topics. I will be able to add a topic to the pre-selected group of topics.
-    - A pre-selected group of topics for the logged-in or logged-out user, will be listed on the left.
+### Editing Searches
 
- - Update Topic
-    - As a logged in user, I want to be able to update a topic that I have attached to a question. I will be able to change a topic in case I change my mind about the type of topic I have assigned to a question.
-
- - Delete Topic
-    - As a logged in user, I want to be able to delete a topic that I have attached to a question. I will be able to remove a topic in case I change my mind about the type of topic I have assigned to a question.
+- As am user or non-user I want to be able to edit my searches
+   - I could have made a mistake when searching for a question and would like to be able to see what I typed originally so I can change it.
