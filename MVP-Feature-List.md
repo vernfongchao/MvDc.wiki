@@ -1,6 +1,6 @@
 This is the MVP Feature list for [MvDc](https://mvdc-vc.herokuapp.com/), a social media/forum app for superhero enthusiasts.
 
-## 1. New Account Creation, Users Login, Users Logout, Demo Login
+# 1. New Account Creation, Users Login, Users Logout, Demo Login
 
  - Users can sign up, log in, and log out.
  - Users can use a demo login to try the site.
@@ -8,7 +8,7 @@ This is the MVP Feature list for [MvDc](https://mvdc-vc.herokuapp.com/), a socia
  - Users are directed to their news feed
  - Logged out users are directed the page they were last on, unless the page is a features for users only, otherwise they are redirected to the landing page to sign in/log in.
 
-### 2. Questions
+## 2. Questions
 
 Logged in users can perform the following actions
 
@@ -21,7 +21,7 @@ Any user can perform the following actions
 
  - Users or non-users can read any question details page
 
-### 3. Answers
+## 3. Answers
 
 Logged in users can perform the following actions
 
@@ -33,7 +33,7 @@ Logged in users can perform the following actions
 Any user can perform the following actions
  - Users or non-users can read any answers made on a question details page
 
-### 3. Comments to Answers
+## 4. Comments to Answers
 
 Logged in users can perform the following actions
 
@@ -46,14 +46,14 @@ Any user can perform the following actions
 
  - Users or non-users can read any comments to answers on a question details page
 
-### 4. Navigation Search Bar
+## 5. Navigation Search Bar
 
 Any user can perform the following actions
 
  - Users or non-users can search up questions or topics 
  - Users or non-users can edit their search
 
-### 5. Topics
+## 6. Topics
 
 Any user can perform the following actions
 
@@ -65,7 +65,7 @@ Any user can perform the following actions
 
  - Users or non-users can click on a topic to view a list of questions that have been related to those topics
 
-### 6. Upvotes, Downvotes
+## 7. Upvotes, Downvotes
 
 Any user can perform the following actions
 
@@ -77,7 +77,7 @@ Any user can perform the following actions
 
  - Users or non-users are able to see how many upvote or downvotes there are to a question, answer, comment, or reply
 
-### 7. Replies to Comments
+## 8. Replies to Comments
 
 Any user can perform the following actions
 
