@@ -24,10 +24,21 @@ This page will display all my tables
 ## Answers
 | column name | data type | details |
 | ----------- | ----------- | -----------|
-| id | integer | pk, increment, not null |
+| id | integer | not null, pk |
 | content | string | not null |
 | userId | int | not null, foreign key |
 | questionId | int | not null, foreign key |
 
 - `userId` references `Users` Table
 - `questionId` references `Questions` Table
+
+## Comments 
+| column name | data type | details |
+| ----------- | ----------- | -----------|
+| id | integer | not null, pk |
+| content | string | not null |
+| userId | int | not null |
+| answerId | int | not null |
+
+- `userId` references `Users` Table
+- `answerId` references `Answers` Table
