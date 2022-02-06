@@ -21,6 +21,7 @@
 | column name | data type | details |
 | ----------- | ----------- | -----------|
 | id | integer | not null, primary key  |
+| title | string | not null |
 | content | string | not null |
 | userId | int | not null, foreign key|
 | createdAt | datetime | not null |
