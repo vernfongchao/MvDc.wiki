@@ -9,4 +9,4 @@ List of features needed for the Minimum Viable Product (MVP) and its CRUD featur
 
 ## [Database Schema](https://github.com/vernfongchao/MvDc/wiki/Database-Schema)
 
-Schema of how our PostgreSQL database will be set up
+Schema of how my PostgreSQL database will be set up
